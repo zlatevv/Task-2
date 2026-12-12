@@ -1,0 +1,17 @@
+/Users/tsvetanzlatev/Downloads/Regular-Exam-Resources/Task-2/Homies.Data/bin/Debug/net6.0/Homies.Data.deps.json
+/Users/tsvetanzlatev/Downloads/Regular-Exam-Resources/Task-2/Homies.Data/bin/Debug/net6.0/Homies.Data.runtimeconfig.json
+/Users/tsvetanzlatev/Downloads/Regular-Exam-Resources/Task-2/Homies.Data/bin/Debug/net6.0/Homies.Data.runtimeconfig.dev.json
+/Users/tsvetanzlatev/Downloads/Regular-Exam-Resources/Task-2/Homies.Data/bin/Debug/net6.0/Homies.Data.dll
+/Users/tsvetanzlatev/Downloads/Regular-Exam-Resources/Task-2/Homies.Data/bin/Debug/net6.0/Homies.Data.pdb
+/Users/tsvetanzlatev/Downloads/Regular-Exam-Resources/Task-2/Homies.Data/obj/Debug/net6.0/Homies.Data.csproj.AssemblyReference.cache
+/Users/tsvetanzlatev/Downloads/Regular-Exam-Resources/Task-2/Homies.Data/obj/Debug/net6.0/Homies.Data.GeneratedMSBuildEditorConfig.editorconfig
+/Users/tsvetanzlatev/Downloads/Regular-Exam-Resources/Task-2/Homies.Data/obj/Debug/net6.0/Homies.Data.AssemblyInfoInputs.cache
+/Users/tsvetanzlatev/Downloads/Regular-Exam-Resources/Task-2/Homies.Data/obj/Debug/net6.0/Homies.Data.AssemblyInfo.cs
+/Users/tsvetanzlatev/Downloads/Regular-Exam-Resources/Task-2/Homies.Data/obj/Debug/net6.0/Homies.Data.csproj.CoreCompileInputs.cache
+/Users/tsvetanzlatev/Downloads/Regular-Exam-Resources/Task-2/Homies.Data/obj/Debug/net6.0/Homies.Data.sourcelink.json
+/Users/tsvetanzlatev/Downloads/Regular-Exam-Resources/Task-2/Homies.Data/obj/Debug/net6.0/Homies.Data.dll
+/Users/tsvetanzlatev/Downloads/Regular-Exam-Resources/Task-2/Homies.Data/obj/Debug/net6.0/refint/Homies.Data.dll
+/Users/tsvetanzlatev/Downloads/Regular-Exam-Resources/Task-2/Homies.Data/obj/Debug/net6.0/Homies.Data.pdb
+/Users/tsvetanzlatev/Downloads/Regular-Exam-Resources/Task-2/Homies.Data/obj/Debug/net6.0/Homies.Data.genruntimeconfig.cache
+/Users/tsvetanzlatev/Downloads/Regular-Exam-Resources/Task-2/Homies.Data/obj/Debug/net6.0/ref/Homies.Data.dll
+/Users/tsvetanzlatev/Downloads/Regular-Exam-Resources/Task-2/Homies.Data/obj/Debug/net6.0/Homies.D.479E6412.Up2Date
